@@ -1,0 +1,71 @@
+[
+  {
+    "id": "cha-gio-cay-phuong",
+    "name": "Chả giò Cây Phượng",
+    "category": "Khai vị",
+    "price": 159000,
+    "description": "Chả giò giòn vàng, cuốn cùng rau sống và nước chấm chua ngọt.",
+    "art": 0,
+    "featured": true
+  },
+  {
+    "id": "bap-gio",
+    "name": "Bắp giò heo hấp giả cầy",
+    "category": "Món chính",
+    "price": 239000,
+    "description": "Bắp giò hấp cùng gia vị đậm đà, dùng với rau thơm.",
+    "art": 2,
+    "featured": true
+  },
+  {
+    "id": "goi-ngo-sen",
+    "name": "Gỏi ngó sen tôm",
+    "category": "Khai vị",
+    "price": 125000,
+    "description": "Ngó sen giòn, tôm và rau thơm với nước mắm chua ngọt.",
+    "art": 0,
+    "featured": true
+  },
+  {
+    "id": "ca-loc",
+    "name": "Cá lóc nướng trui",
+    "category": "Món chính",
+    "price": 285000,
+    "description": "Cá nướng thơm, cuốn bánh tráng cùng rau sống và mắm me.",
+    "art": 1,
+    "featured": true
+  },
+  {
+    "id": "suon-nuong",
+    "name": "Sườn nướng mật ong",
+    "category": "Món chính",
+    "price": 195000,
+    "description": "Sườn mềm nướng mật ong, ăn kèm rau củ theo mùa.",
+    "art": 2,
+    "featured": true
+  },
+  {
+    "id": "com-sen",
+    "name": "Cơm hạt sen",
+    "category": "Món chính",
+    "price": 115000,
+    "description": "Cơm thơm cùng hạt sen và rau củ trong lá sen.",
+    "art": 3
+  },
+  {
+    "id": "tra-dao",
+    "name": "Trà đào cam sả",
+    "category": "Thức uống",
+    "price": 49000,
+    "description": "Trà thanh mát với đào, cam và hương sả.",
+    "art": 4
+  },
+  {
+    "id": "che-hat-sen",
+    "name": "Chè hạt sen",
+    "category": "Tráng miệng",
+    "price": 45000,
+    "description": "Hạt sen mềm, nước đường thanh và lá dứa.",
+    "art": 5
+  }
+]

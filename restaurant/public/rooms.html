@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phòng nghỉ — Cây Phượng</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/admin.css"><script src="/rooms.js" defer></script>
+  <link rel="stylesheet" href="/figma.css">
+</head>
+<body>
+  <header class="header"><div class="shell header-inner">
+    <a class="brand" href="/"><img src="/icon.svg" alt="" width="52" height="52"><span><strong>Cây Phượng K18</strong></span></a>
+    <nav aria-label="Điều hướng chính"><a href="/">Trang chủ</a><a href="/#menu">Thực đơn</a><a href="/rooms" aria-current="page">Phòng nghỉ</a></nav>
+    <a class="button button-dark" href="#room-list">Xem phòng <span aria-hidden="true">↗</span></a>
+  </div></header>
+  <main>
+    <section class="shell room-hero">
+      <div class="room-hero-copy"><p class="eyebrow"><span class="line"></span> Không gian lưu trú</p>
+        <h1>Ở lại cùng<br><em>Cây Phượng.</em></h1>
+        <p>Khám phá các hạng phòng và gửi yêu cầu lưu trú theo ngày bạn mong muốn.</p>
+        <a class="button button-dark" href="#room-list">Khám phá phòng <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="room-hero-art room-art art-0" role="img" aria-label="Minh họa phòng"></div>
+    </section>
+    <section class="shell menu-section" id="room-list">
+      <p class="eyebrow"><span class="line"></span> Hạng phòng</p>
+      <h2>Chọn không gian <em>phù hợp</em></h2>
+      <p class="menu-note">Hạng phòng, hình minh họa và giá trong bản demo là dữ liệu mẫu.</p>
+      <div class="dish-grid room-grid" id="room-grid" aria-live="polite"><p>Đang tải phòng…</p></div>
+    </section>
+  </main>
+  <footer class="footer shell"><a class="brand" href="/"><img src="/icon.svg" alt="" width="36" height="36"><span><strong>Cây Phượng</strong></span></a><p>Không gian lưu trú · Bản demo</p><a href="/admin">Trang quản trị</a></footer>
+  <dialog id="stay-dialog"><form id="stay-form">
+    <div class="dialog-head"><h2>Đặt phòng</h2><button type="button" class="close" id="stay-close" aria-label="Đóng">×</button></div>
+    <p id="stay-room"></p>
+    <label>Họ tên<input name="name" required maxlength="80" autocomplete="name"></label>
+    <div class="form-row"><label>Nhận phòng<input type="date" name="checkIn" required></label><label>Trả phòng<input type="date" name="checkOut" required></label></div>
+    <label>Số khách<input name="guests" type="number" min="1" required value="1"></label>
+    <p class="total" id="stay-total"></p>
+    <button class="button button-dark" type="submit">Gửi yêu cầu</button><p class="feedback" role="status"></p>
+  </form></dialog>
+</body></html>

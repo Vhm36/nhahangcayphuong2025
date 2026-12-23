@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quản trị — Cây Phượng</title><link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/admin.css"><script src="/admin.js" defer></script>
+</head><body class="admin">
+  <aside class="admin-side">
+    <a class="admin-brand" href="/"><img src="/icon.svg" alt="" width="62" height="62"><span>Cây Phượng <small>K18</small></span></a>
+    <p class="side-title">Dashboard</p>
+    <nav id="admin-nav" aria-label="Quản trị">
+      <button data-tab="overview" class="active">◫ <span>Tổng quan</span></button>
+      <button data-tab="menu">▤ <span>Quản lý thực đơn</span></button>
+      <button data-tab="rooms">⌂ <span>Quản lý phòng</span></button>
+      <button data-tab="orders">▧ <span>Đơn hàng</span></button>
+      <button data-tab="reservations">◷ <span>Đặt bàn</span></button>
+      <button data-tab="stays">▣ <span>Đặt phòng</span></button>
+    </nav>
+    <a class="back-site" href="/">← Về trang khách</a>
+  </aside>
+  <main class="admin-main">
+    <header class="admin-top"><span>Quản trị Cây Phượng</span><span class="admin-user"><i>Q</i> Quản trị viên</span></header>
+    <div class="admin-content">
+      <div class="admin-heading"><div><p class="admin-kicker">DASHBOARD</p><h1 id="admin-title">Tổng quan</h1></div><button id="refresh" class="admin-btn secondary">↻ Làm mới</button></div>
+      <p class="admin-sub" id="admin-sub">Theo dõi hoạt động nhà hàng và phòng nghỉ.</p>
+      <div class="metrics" id="metrics"></div>
+      <section class="admin-panel">
+        <div class="panel-head"><h2 id="panel-title">Yêu cầu gần đây</h2><div id="panel-actions"></div></div>
+        <div class="admin-table-wrap"><table><thead id="table-head"></thead><tbody id="table-body"></tbody></table></div>
+        <p id="admin-empty" class="admin-empty" hidden>Chưa có dữ liệu.</p>
+      </section>
+      <section class="admin-panel" id="inventory-panel">
+        <div class="panel-head"><h2>Danh sách phòng</h2><button class="admin-btn secondary" data-go="rooms">Xem phòng</button></div>
+        <div id="inventory" class="inventory"></div>
+      </section>
+      <p class="admin-foot">Bản quản trị local · Dữ liệu mẫu</p>
+    </div>
+  </main>
+  <dialog id="admin-dialog"><form id="catalog-form">
+    <div class="panel-head"><h2 id="catalog-title">Thêm món</h2><button type="button" class="admin-btn secondary" id="catalog-close">Đóng</button></div>
+    <label>Tên<input name="name" required maxlength="80"></label>
+    <label>Mô tả<textarea name="description" required maxlength="300"></textarea></label>
+    <label>Giá (VNĐ)<input name="price" type="number" min="0" required></label>
+    <label id="category-field">Danh mục<input name="category" maxlength="50"></label>
+    <label id="capacity-field" hidden>Số khách tối đa<input name="capacity" type="number" min="1" max="20"></label>
+    <label id="units-field" hidden>Mã phòng, cách nhau bằng dấu phẩy<input name="units"></label>
+    <button class="admin-btn" type="submit">Lưu</button><p id="catalog-feedback" role="status"></p>
+  </form></dialog>
+  <div id="admin-toast" role="status"></div>
+</body></html>
