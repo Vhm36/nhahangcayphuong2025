@@ -1,0 +1,37 @@
+[
+  {
+    "id": "garden",
+    "name": "Phòng view hồ",
+    "description": "Không gian gần thiên nhiên với ban công và góc ngắm hồ.",
+    "price": 300000,
+    "capacity": 2,
+    "units": [
+      "101",
+      "102"
+    ],
+    "art": 0
+  },
+  {
+    "id": "wood",
+    "name": "Căn gỗ nhỏ",
+    "description": "Căn phòng ấm cúng với nội thất gỗ, phù hợp cho hai khách.",
+    "price": 450000,
+    "capacity": 2,
+    "units": [
+      "201",
+      "202"
+    ],
+    "art": 1
+  },
+  {
+    "id": "bungalow",
+    "name": "Bungalow xanh",
+    "description": "Không gian riêng cho gia đình, gần khu vườn của homestay.",
+    "price": 500000,
+    "capacity": 4,
+    "units": [
+      "301"
+    ],
+    "art": 2
+  }
+]
